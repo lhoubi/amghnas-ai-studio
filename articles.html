@@ -291,6 +291,9 @@
     @media(max-width:640px){.nav-support-btn{padding:0.22rem 0.55rem;font-size:0.72rem;}.footer-support-card{padding:1.35rem 1.1rem;margin-bottom:1.75rem;}.fsc-title{font-size:1.25rem;}.fsc-desc{font-size:0.84rem;}.fsc-actions{flex-direction:column;width:100%;gap:0.6rem;}.fsc-btn-kofi,.fsc-btn-more{width:100%;justify-content:center;}}
     @media(max-width:380px){.nav-support-btn span{display:none;}.nav-support-btn{padding:0.25rem 0.45rem;}}
 
+      .footer-social{display:flex;justify-content:center;align-items:center;gap:0.85rem;margin:0.35rem 0 1.25rem;}
+    .footer-social-link{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;border:1.5px solid var(--border);background:var(--card-bg);color:var(--ochre);text-decoration:none;transition:all 0.2s ease;}
+    .footer-social-link:hover{background:var(--ochre);color:#fff;border-color:var(--ochre);transform:translateY(-2px);box-shadow:0 4px 14px rgba(201,133,58,0.28);}
   </style>
 
   <script type="application/ld+json">
@@ -461,14 +464,22 @@
       <a href="support.html" style="color:var(--ochre);font-weight:700;">Support amghnas 💛</a>
       <a href="privacy.html">Privacy Policy</a>
     </div>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/amghnas_com/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="amghnas on Instagram" title="Instagram">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+      <a href="https://www.youtube.com/@amghnasss" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="amghnas on YouTube" title="YouTube">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </a>
+    </div>
     <p class="footer-credit">Made with ❤ for Amazigh culture &amp; heritage · By Anaruz Elhabib</p>
-    <p class="footer-copy">&copy; <span id="copyright-year"></span> amghnas.com</p>
+    <p class="footer-copy">&copy; <span id="copyright-year">2027</span> amghnas.com</p>
   </footer>
 </div>
 
 <script src="themeToggle.js"></script>
 <script>
-  document.getElementById('copyright-year').textContent = new Date().getFullYear();
+  document.getElementById('copyright-year').textContent = Math.max(2027, new Date().getFullYear());
   // Hamburger menu
   const hamburger = document.getElementById('hamburger');
   const navLinks = document.querySelector('.nav-links');
